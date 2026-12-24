@@ -1,0 +1,371 @@
+{
+  "_leggimi": "Le armi del gioco: nomi inventati, valori scelti per l'equilibrio delle partite.",
+  "armi": [
+    {
+      "nome": "ZEFIRO",
+      "tipo": "fucile d'assalto",
+      "calibro": "5,56",
+      "colpi_al_minuto": 690,
+      "danno": 36,
+      "caricatore": 30,
+      "riserva": 120,
+      "secondi_ricarica": 2.2,
+      "rinculo_su_gradi": 0.46,
+      "rinculo_lato_gradi": 0.2,
+      "distanza_danno_pieno_m": 25,
+      "distanza_danno_minimo_m": 45,
+      "danno_minimo_percento": 60,
+      "stato": "nel gioco",
+      "operatori": [
+        "LIBECCIO",
+        "RECLUTA"
+      ],
+      "automatica": true
+    },
+    {
+      "nome": "SOLARIS",
+      "tipo": "fucile d'assalto",
+      "calibro": "5,56x45",
+      "colpi_al_minuto": 850,
+      "danno": 30,
+      "caricatore": 30,
+      "riserva": 120,
+      "secondi_ricarica": 2.1,
+      "rinculo_su_gradi": 0.55,
+      "rinculo_lato_gradi": 0.24,
+      "distanza_danno_pieno_m": 20,
+      "distanza_danno_minimo_m": 40,
+      "danno_minimo_percento": 55,
+      "stato": "bozza",
+      "operatori": [
+        "BORA"
+      ],
+      "automatica": true
+    },
+    {
+      "nome": "NORDO",
+      "tipo": "fucile d'assalto",
+      "calibro": "5,56x45",
+      "colpi_al_minuto": 600,
+      "danno": 38,
+      "caricatore": 30,
+      "riserva": 120,
+      "secondi_ricarica": 2.3,
+      "rinculo_su_gradi": 0.52,
+      "rinculo_lato_gradi": 0.22,
+      "distanza_danno_pieno_m": 28,
+      "distanza_danno_minimo_m": 50,
+      "danno_minimo_percento": 65,
+      "stato": "bozza",
+      "operatori": [
+        "GRECALE"
+      ],
+      "automatica": true
+    },
+    {
+      "nome": "VALLE",
+      "tipo": "mitraglietta",
+      "calibro": "9x19",
+      "colpi_al_minuto": 800,
+      "danno": 34,
+      "caricatore": 30,
+      "riserva": 150,
+      "secondi_ricarica": 2.0,
+      "rinculo_su_gradi": 0.28,
+      "rinculo_lato_gradi": 0.14,
+      "distanza_danno_pieno_m": 12,
+      "distanza_danno_minimo_m": 30,
+      "danno_minimo_percento": 55,
+      "stato": "bozza",
+      "operatori": [
+        "MAESTRALE"
+      ],
+      "automatica": true
+    },
+    {
+      "nome": "KRONO",
+      "tipo": "mitraglietta",
+      "calibro": "9x19",
+      "colpi_al_minuto": 950,
+      "danno": 30,
+      "caricatore": 30,
+      "riserva": 150,
+      "secondi_ricarica": 1.9,
+      "rinculo_su_gradi": 0.24,
+      "rinculo_lato_gradi": 0.12,
+      "distanza_danno_pieno_m": 10,
+      "distanza_danno_minimo_m": 28,
+      "danno_minimo_percento": 50,
+      "stato": "bozza",
+      "operatori": [
+        "LIBECCIO"
+      ],
+      "automatica": true
+    },
+    {
+      "nome": "TUONO",
+      "tipo": "fucile a pompa",
+      "calibro": "calibro 12",
+      "colpi_al_minuto": 75,
+      "danno": 14,
+      "caricatore": 6,
+      "riserva": 36,
+      "secondi_ricarica": 4.2,
+      "rinculo_su_gradi": 3.2,
+      "rinculo_lato_gradi": 0.6,
+      "distanza_danno_pieno_m": 6,
+      "distanza_danno_minimo_m": 20,
+      "danno_minimo_percento": 35,
+      "stato": "bozza",
+      "operatori": [
+        "GRECALE"
+      ],
+      "pallini": 9,
+      "automatica": false
+    },
+    {
+      "nome": "AGUGLIA",
+      "tipo": "fucile di precisione",
+      "calibro": ".338 Lapua Magnum",
+      "colpi_al_minuto": 45,
+      "danno": 98,
+      "caricatore": 5,
+      "riserva": 25,
+      "secondi_ricarica": 3.2,
+      "rinculo_su_gradi": 3.0,
+      "rinculo_lato_gradi": 0.9,
+      "distanza_danno_pieno_m": 80,
+      "distanza_danno_minimo_m": 200,
+      "danno_minimo_percento": 75,
+      "stato": "bozza",
+      "operatori": [
+        "GRECALE"
+      ],
+      "automatica": false
+    },
+    {
+      "nome": "TAMBURO",
+      "tipo": "mitragliatrice leggera",
+      "calibro": "5,56x45",
+      "colpi_al_minuto": 850,
+      "danno": 32,
+      "caricatore": 200,
+      "riserva": 400,
+      "secondi_ricarica": 5.5,
+      "rinculo_su_gradi": 0.62,
+      "rinculo_lato_gradi": 0.35,
+      "distanza_danno_pieno_m": 30,
+      "distanza_danno_minimo_m": 60,
+      "danno_minimo_percento": 50,
+      "stato": "bozza",
+      "operatori": [
+        "SCIROCCO"
+      ],
+      "automatica": true
+    },
+    {
+      "nome": "SCINTILLA",
+      "tipo": "pistola",
+      "calibro": "9x19",
+      "colpi_al_minuto": 400,
+      "danno": 28,
+      "caricatore": 17,
+      "riserva": 68,
+      "secondi_ricarica": 1.6,
+      "rinculo_su_gradi": 0.35,
+      "rinculo_lato_gradi": 0.18,
+      "distanza_danno_pieno_m": 8,
+      "distanza_danno_minimo_m": 25,
+      "danno_minimo_percento": 55,
+      "stato": "bozza",
+      "operatori": [
+        "BORA",
+        "LIBECCIO",
+        "RECLUTA"
+      ],
+      "automatica": false
+    },
+    {
+      "nome": "BASCULA",
+      "tipo": "fucile d'assalto",
+      "calibro": "7,62x51",
+      "colpi_al_minuto": 600,
+      "danno": 44,
+      "caricatore": 20,
+      "riserva": 80,
+      "secondi_ricarica": 2.5,
+      "rinculo_su_gradi": 0.85,
+      "rinculo_lato_gradi": 0.38,
+      "distanza_danno_pieno_m": 35,
+      "distanza_danno_minimo_m": 65,
+      "danno_minimo_percento": 68,
+      "stato": "bozza",
+      "operatori": [
+        "SCIROCCO"
+      ],
+      "automatica": true
+    },
+    {
+      "nome": "RONDINE",
+      "tipo": "fucile d'assalto",
+      "calibro": "5,56x45",
+      "colpi_al_minuto": 775,
+      "danno": 33,
+      "caricatore": 30,
+      "riserva": 120,
+      "secondi_ricarica": 2.15,
+      "rinculo_su_gradi": 0.48,
+      "rinculo_lato_gradi": 0.21,
+      "distanza_danno_pieno_m": 24,
+      "distanza_danno_minimo_m": 44,
+      "danno_minimo_percento": 58,
+      "stato": "bozza",
+      "operatori": [
+        "BORA"
+      ],
+      "automatica": true
+    },
+    {
+      "nome": "SFERA",
+      "tipo": "fucile d'assalto",
+      "calibro": "5,56x45",
+      "colpi_al_minuto": 650,
+      "danno": 35,
+      "caricatore": 30,
+      "riserva": 120,
+      "secondi_ricarica": 2.25,
+      "rinculo_su_gradi": 0.5,
+      "rinculo_lato_gradi": 0.23,
+      "distanza_danno_pieno_m": 26,
+      "distanza_danno_minimo_m": 48,
+      "danno_minimo_percento": 62,
+      "stato": "bozza",
+      "operatori": [
+        "MAESTRALE"
+      ],
+      "automatica": true
+    },
+    {
+      "nome": "FOLGORE",
+      "tipo": "mitraglietta",
+      "calibro": "4,6x30",
+      "colpi_al_minuto": 950,
+      "danno": 27,
+      "caricatore": 40,
+      "riserva": 160,
+      "secondi_ricarica": 2.05,
+      "rinculo_su_gradi": 0.26,
+      "rinculo_lato_gradi": 0.13,
+      "distanza_danno_pieno_m": 14,
+      "distanza_danno_minimo_m": 34,
+      "danno_minimo_percento": 58,
+      "stato": "bozza",
+      "operatori": [
+        "LIBECCIO"
+      ],
+      "automatica": true
+    },
+    {
+      "nome": "SAETTA",
+      "tipo": "mitraglietta",
+      "calibro": "5,7x28",
+      "colpi_al_minuto": 800,
+      "danno": 31,
+      "caricatore": 50,
+      "riserva": 150,
+      "secondi_ricarica": 2.4,
+      "rinculo_su_gradi": 0.27,
+      "rinculo_lato_gradi": 0.15,
+      "distanza_danno_pieno_m": 15,
+      "distanza_danno_minimo_m": 36,
+      "danno_minimo_percento": 60,
+      "stato": "bozza",
+      "operatori": [
+        "BORA"
+      ],
+      "automatica": true
+    },
+    {
+      "nome": "GRANDINE",
+      "tipo": "fucile a pompa",
+      "calibro": "calibro 12",
+      "colpi_al_minuto": 240,
+      "danno": 12,
+      "caricatore": 8,
+      "riserva": 40,
+      "secondi_ricarica": 3.4,
+      "rinculo_su_gradi": 2.1,
+      "rinculo_lato_gradi": 0.55,
+      "distanza_danno_pieno_m": 5,
+      "distanza_danno_minimo_m": 18,
+      "danno_minimo_percento": 32,
+      "stato": "bozza",
+      "operatori": [
+        "SCIROCCO"
+      ],
+      "pallini": 9,
+      "automatica": false
+    },
+    {
+      "nome": "FALCO",
+      "tipo": "fucile di precisione",
+      "calibro": "7,62x51",
+      "colpi_al_minuto": 180,
+      "danno": 68,
+      "caricatore": 10,
+      "riserva": 40,
+      "secondi_ricarica": 2.7,
+      "rinculo_su_gradi": 1.45,
+      "rinculo_lato_gradi": 0.42,
+      "distanza_danno_pieno_m": 55,
+      "distanza_danno_minimo_m": 120,
+      "danno_minimo_percento": 70,
+      "stato": "bozza",
+      "operatori": [
+        "MAESTRALE"
+      ],
+      "automatica": false
+    },
+    {
+      "nome": "MACIGNO",
+      "tipo": "pistola",
+      "calibro": ".45 ACP",
+      "colpi_al_minuto": 300,
+      "danno": 42,
+      "caricatore": 8,
+      "riserva": 32,
+      "secondi_ricarica": 1.85,
+      "rinculo_su_gradi": 0.72,
+      "rinculo_lato_gradi": 0.31,
+      "distanza_danno_pieno_m": 10,
+      "distanza_danno_minimo_m": 28,
+      "danno_minimo_percento": 58,
+      "stato": "bozza",
+      "operatori": [
+        "SCIROCCO",
+        "GRECALE"
+      ],
+      "automatica": false
+    },
+    {
+      "nome": "GUIZZO",
+      "tipo": "pistola",
+      "calibro": "9x19",
+      "colpi_al_minuto": 550,
+      "danno": 24,
+      "caricatore": 19,
+      "riserva": 76,
+      "secondi_ricarica": 1.75,
+      "rinculo_su_gradi": 0.44,
+      "rinculo_lato_gradi": 0.25,
+      "distanza_danno_pieno_m": 7,
+      "distanza_danno_minimo_m": 22,
+      "danno_minimo_percento": 48,
+      "stato": "bozza",
+      "operatori": [
+        "MAESTRALE"
+      ],
+      "automatica": true
+    }
+  ]
+}

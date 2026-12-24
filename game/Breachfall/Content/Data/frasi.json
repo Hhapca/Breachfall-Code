@@ -1,0 +1,199 @@
+{
+  "_leggimi": "Frasi del gioco. Ruota: 8 per pagina, nell'ordine scritto qui. 'simbolo' e' un file di Content/UI/Svg; 'punto': true segnala anche il punto che si sta guardando. Massimo 40 caratteri.",
+  "ruota_comunicazione": [
+    {
+      "id": "nemico_qui",
+      "testo": "Nemico qui",
+      "simbolo": "role_recon",
+      "punto": true
+    },
+    {
+      "id": "pericolo",
+      "testo": "Pericolo!",
+      "simbolo": "ico_bell",
+      "punto": true
+    },
+    {
+      "id": "aiuto",
+      "testo": "Mi serve aiuto",
+      "simbolo": "ico_plus",
+      "punto": false
+    },
+    {
+      "id": "coprimi",
+      "testo": "Coprimi!",
+      "simbolo": "role_support",
+      "punto": false
+    },
+    {
+      "id": "sto_arrivando",
+      "testo": "Sto arrivando",
+      "simbolo": "ico_arrow",
+      "punto": false
+    },
+    {
+      "id": "aspetta_qui",
+      "testo": "Aspetta qui",
+      "simbolo": "ico_clock",
+      "punto": true
+    },
+    {
+      "id": "ritirata",
+      "testo": "Ritirata!",
+      "simbolo": "ico_chevron_left",
+      "punto": false
+    },
+    {
+      "id": "breccia_qui",
+      "testo": "Breccia qui",
+      "simbolo": "role_breach",
+      "punto": true
+    },
+    {
+      "id": "seguimi",
+      "testo": "Seguimi",
+      "simbolo": "ico_friends",
+      "punto": false
+    },
+    {
+      "id": "rinforza_muro",
+      "testo": "Rinforza questo muro",
+      "simbolo": "role_defense",
+      "punto": true
+    },
+    {
+      "id": "uso_drone",
+      "testo": "Guardo con il drone",
+      "simbolo": "gad_drone",
+      "punto": false
+    },
+    {
+      "id": "munizioni_finite",
+      "testo": "Munizioni finite",
+      "simbolo": "ico_close",
+      "punto": false
+    },
+    {
+      "id": "zona_sicura",
+      "testo": "Zona sicura",
+      "simbolo": "ico_check",
+      "punto": true
+    },
+    {
+      "id": "non_entrare",
+      "testo": "Non entrare",
+      "simbolo": "ico_ban",
+      "punto": true
+    },
+    {
+      "id": "attenzione_spalle",
+      "testo": "Attenzione alle spalle",
+      "simbolo": "ico_target",
+      "punto": false
+    }
+  ],
+  "schermata_eliminazione": [
+    {
+      "id": "eliminato",
+      "testo": "Sei stato eliminato"
+    },
+    {
+      "id": "che_peccato",
+      "testo": "Che peccato!"
+    },
+    {
+      "id": "ci_sei_quasi",
+      "testo": "Ci sei quasi"
+    },
+    {
+      "id": "riprova",
+      "testo": "Riprova, ce la fai"
+    },
+    {
+      "id": "squadra_conta",
+      "testo": "La squadra conta su di te"
+    },
+    {
+      "id": "non_mollare",
+      "testo": "Non mollare!"
+    },
+    {
+      "id": "errore_insegna",
+      "testo": "Ogni errore insegna"
+    },
+    {
+      "id": "aiuta_droni",
+      "testo": "Aiuta la squadra con i droni"
+    },
+    {
+      "id": "bella_partita",
+      "testo": "Bella partita lo stesso"
+    },
+    {
+      "id": "torna_piu_forte",
+      "testo": "Torna più forte"
+    }
+  ],
+  "consigli_caricamento": [
+    {
+      "id": "cons_drone",
+      "testo": "Usa il drone prima di entrare"
+    },
+    {
+      "id": "cons_drone_tieni",
+      "testo": "Conserva il secondo drone per dopo"
+    },
+    {
+      "id": "cons_drone_riprendi",
+      "testo": "Puoi riprendere il drone da terra"
+    },
+    {
+      "id": "cons_telecamere",
+      "testo": "Una luce rossa indica una telecamera"
+    },
+    {
+      "id": "cons_spara_telecamere",
+      "testo": "Le telecamere si possono distruggere"
+    },
+    {
+      "id": "cons_rinforza",
+      "testo": "Rinforza i muri vicino agli obiettivi"
+    },
+    {
+      "id": "cons_cartongesso",
+      "testo": "I proiettili passano il cartongesso"
+    },
+    {
+      "id": "cons_rialza",
+      "testo": "Rialza i compagni a terra con F"
+    },
+    {
+      "id": "cons_ferita",
+      "testo": "A terra, premi sulla ferita"
+    },
+    {
+      "id": "cons_testa",
+      "testo": "Un colpo alla testa elimina subito"
+    },
+    {
+      "id": "cons_ostaggio",
+      "testo": "Attento a dove spari: ostaggio in casa"
+    },
+    {
+      "id": "cons_area",
+      "testo": "Per prendere la stanza, restaci dentro"
+    },
+    {
+      "id": "cons_corporatura",
+      "testo": "Leggero e veloce, o lento e protetto"
+    },
+    {
+      "id": "cons_ban",
+      "testo": "Bandisci chi ti mette in difficoltà"
+    },
+    {
+      "id": "cons_disinnescatore",
+      "testo": "Difendi sempre il disinnescatore"
+    }
+  ]
+}

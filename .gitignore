@@ -1,0 +1,42 @@
+# Unreal Engine (generated, rebuilt locally)
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+.vs/
+*.sln
+*.VC.db
+tests/
+__pycache__/
+*.pyc
+
+# This repository is public: files of other authors must never get in, not even by mistake.
+# Only text, our own symbols and the pictures in docs/immagini are allowed.
+*.uasset
+*.umap
+*.ubulk
+*.fbx
+*.glb
+*.gltf
+*.obj
+*.blend
+*.bin
+*.zip
+*.rar
+*.7z
+*.wav
+*.ogg
+*.mp3
+*.mp4
+*.tga
+*.exr
+*.hdr
+*.png
+*.webp
+*.jpeg
+*.ttf
+*.otf
+*.jpg
+!docs/immagini/*.jpg
+assets_src/
